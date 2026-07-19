@@ -1,0 +1,15 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large model artifacts
+*.pkl
+
+# Portfolio-styled render cards (not project outputs)
+card_*.png
+
+# OS
+.DS_Store
